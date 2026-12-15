@@ -1,0 +1,6 @@
+Publicação INCOMPLETA - 2026-12-15 19:34 -03
+SHA usado: cdb2347dce316e38e29d1b8dab2151b196306ed4
+cf-q1.jpg: publicado (media id 18115784987226932)
+cf-q2.jpg: FALHOU - "The requested resource does not exist: Das Medium mit der ID 17920904310492543 kann nicht gefunden werden."
+cf-q3.jpg, cf-q4.jpg, cf-q5.jpg: não enviados
+Atenção: NÃO reenviar a cf-q1.
